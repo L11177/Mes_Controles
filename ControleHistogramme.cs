@@ -20,6 +20,7 @@ namespace Mes_Controles
         {
             InitializeComponent();
             this.BackColor = Color.White;
+        }
         public void ChargerPoints(List<HistoPoint> nouvelleListe)
         {
             _points = nouvelleListe;
